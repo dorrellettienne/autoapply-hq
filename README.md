@@ -1,10 +1,10 @@
 # AutoApply HQ
 
-**An AI-assisted job application workspace that tailors CVs to individual roles using evidence from the candidate’s own experience.** The candidate reviews the materials and stays in control of submission.
+**An AI agent for job discovery and application preparation.** AutoApply HQ finds and ranks vacancies, assesses fit, and tailors CVs using evidence from the candidate’s own experience. The candidate decides what gets submitted.
 
 ## What it does
 
-- Imports vacancies and matches them with application history to avoid duplicate work.
+- Imports and ranks vacancies, assesses suitability, and checks application history to avoid duplicate work.
 - Uses a candidate’s CV, verified project details and other approved evidence to draft role-specific materials. Unsupported claims are not a way to fill a keyword gap.
 - Keeps CV preparation and employer-form verification independent. When automatic verification cannot finish, an eligible application can still be handed back to the candidate with the prepared PDF and employer link.
 - Tracks materials and outcomes separately. Opening an employer link or approving a document does not mark an application as submitted.
@@ -14,7 +14,7 @@
 ```mermaid
 flowchart LR
     V[Vacancy sources] --> Q[Python workflow + SQLite]
-    E[Candidate evidence] --> P[AI-assisted preparation]
+    E[Candidate evidence] --> P[AI agent: assess and prepare]
     Q --> P
     Q --> F[Employer-form verification]
     P --> R[Private review workspace]
