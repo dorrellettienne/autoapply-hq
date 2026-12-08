@@ -1,0 +1,1 @@
+"""Vacancy and discovery contracts."""

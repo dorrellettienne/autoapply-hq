@@ -1,0 +1,1 @@
+CREATE INDEX `hq_commands_status_created_at` ON `hq_commands` (`status`,`created_at`);

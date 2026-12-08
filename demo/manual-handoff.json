@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "employer": "Tern Labs (fictional)",
+  "role": "Junior Software Engineer",
+  "cv": {
+    "version": 1,
+    "review": "passed_with_warnings"
+  },
+  "employer_form": {
+    "status": "rate_limited",
+    "url": "https://careers.example.invalid/jobs/demo-42"
+  },
+  "candidate_action": "review_cv_or_apply_yourself",
+  "submission": "none",
+  "automatic_submission_allowed": false
+}

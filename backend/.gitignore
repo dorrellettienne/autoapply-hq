@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.env
+.env.*
+!.env.example
+/data/*
+!/data/.gitkeep
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-*
+*.sqlite3-*
+*.db-*
+client_secret*.json
+google-oauth-client.json
+google-oauth-token.json
+google-docs-oauth-token.json
+
+# Machine-local Chrome native registration and compiled launcher
+/chrome-native/native-manifest.json
+/chrome-native/AutoApplyNative.exe

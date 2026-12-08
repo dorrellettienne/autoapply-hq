@@ -1,0 +1,42 @@
+{
+  "platform": "hiringcafe",
+  "version": 1,
+  "saved_searches": [{"name": "Synthetic London technology search", "filters": [{"label": "Workplace", "value": "Hybrid"}]}],
+  "pages": [
+    {
+      "source": "public", "query": "software/london-hybrid", "next_cursor": "page-2",
+      "jobs": [{
+        "id": "synthetic-backend", "company": "Example Systems",
+        "title": "Backend Engineer", "location": "London, United Kingdom",
+        "workplaceType": "Hybrid", "employmentTypes": ["Full Time"],
+        "compensation": {"minimum": "£32k", "maximum": "£38,000", "currency": "GBP", "frequency": "Yearly"},
+        "datePosted": "2026-11-28T05:00:00Z",
+        "description": "Build and maintain Python services and PostgreSQL integrations.",
+        "degree_requirements": ["Degree or equivalent experience"],
+        "applyUrl": "https://example.invalid/jobs/backend-42",
+        "canonical_application_url": "https://example.invalid/jobs/backend-42",
+        "employer_requisition_id": "backend-42", "requisition_verified": true
+      }]
+    },
+    {
+      "source": "public", "query": "software/london-hybrid", "cursor": "page-2", "complete": true,
+      "jobs": [{"id": "synthetic-old", "title": "Software Developer", "location": "London, UK", "workplaceType": "Hybrid", "datePosted": "2026-09-01"}]
+    },
+    {
+      "source": "saved_search", "query": "Synthetic London technology search", "complete": true,
+      "jobs": [{"id": "synthetic-backend", "title": "Backend Engineer"}]
+    },
+    {
+      "source": "saved_job", "query": "saved", "complete": true,
+      "jobs": [{"job_id": "synthetic-backend", "title": "Backend Engineer"}]
+    },
+    {
+      "source": "talent_agent", "query": "synthetic-agent", "complete": false,
+      "jobs": [{"id": "synthetic-data", "title": "Data Analyst", "location": "United Kingdom", "workplaceType": "Remote"}]
+    },
+    {
+      "source": "detail", "query": "synthetic-backend", "complete": true,
+      "jobs": [{"id": "synthetic-backend", "title": "Backend Engineer", "description": "Build and maintain Python services and PostgreSQL integrations."}]
+    }
+  ]
+}

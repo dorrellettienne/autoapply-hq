@@ -1,0 +1,53 @@
+{
+  "platform": "hiringcafe",
+  "version": 2,
+  "runs": [
+    {
+      "run_id": "synthetic-2026-11-28T07:00Z",
+      "run_timestamp": "2026-11-28T07:00:00Z",
+      "coverage": {
+        "vacancy_count": 1,
+        "searches": [
+          {"discovery_source": "public", "query": "software/london-hybrid", "status": "partial", "matches": null},
+          {"discovery_source": "public", "query": "qa/uk-remote", "status": "complete", "matches": 0},
+          {"discovery_source": "talent_agent", "query": "synthetic-agent", "status": "unavailable"}
+        ],
+        "verification_limitations": ["Public results were capped. Talent Agent was unavailable."]
+      },
+      "vacancies": [
+        {
+          "discovery_source": "public",
+          "query": "software/london-hybrid",
+          "verified_fields": ["canonical_application_url", "employer_requisition_id", "availability"],
+          "job": {
+            "hiringcafe_id": "synthetic-backend",
+            "employer": "Example Systems",
+            "title": "Backend Engineer",
+            "job_family": "software",
+            "location": "London, United Kingdom",
+            "working_arrangement": "hybrid",
+            "employment_type": ["Full Time"],
+            "salary_minimum": "32000",
+            "salary_maximum": "38000",
+            "currency": "GBP",
+            "salary_frequency": "yearly",
+            "posted_at": "2026-11-28",
+            "discovered_at": "2026-11-28T06:55:00Z",
+            "last_verified_at": "2026-11-28T06:58:00Z",
+            "hiringcafe_url": "https://hiringcafe.com/job/synthetic-backend",
+            "canonical_application_url": "https://example.invalid/jobs/backend-42",
+            "employer_requisition_id": "backend-42",
+            "description": "Build Python services. Maintain PostgreSQL integrations.",
+            "essential_requirements": ["Python"],
+            "desirable_requirements": ["PostgreSQL"],
+            "degree_requirements": null,
+            "experience_requirements": ["Experience building a web service"],
+            "suitability_score": 82,
+            "skills_gaps": ["PostgreSQL indexing"],
+            "availability": "open"
+          }
+        }
+      ]
+    }
+  ]
+}

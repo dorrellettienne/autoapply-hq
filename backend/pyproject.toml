@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hiringcafe-autoapply"
+version = "0.1.0"
+description = "Local foundation for a HiringCafe application workflow"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["pydantic>=2,<3", "pydantic-settings>=2,<3", "tzdata>=2025.2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.11,<1"]
+google = ["google-auth[requests]>=2,<3", "google-auth-oauthlib>=1.5,<2", "requests>=2,<3"]
+materials = ["python-docx>=1,<2", "reportlab>=4,<5", "pypdf>=5,<7"]
+browser = ["playwright>=1.50,<2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+hiringcafe_autoapply = ["hosted_cv_instructions.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-config --strict-markers"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

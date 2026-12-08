@@ -1,0 +1,1 @@
+"""HiringCafe application workflow foundation."""

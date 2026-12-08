@@ -1,0 +1,16 @@
+{
+    "manifest_version":  3,
+    "name":  "AutoApply Assistant",
+    "version":  "0.2.0",
+    "description":  "Adaptive autofill for verified, approved AutoApply recruitment forms. Never submits.",
+    "key":  "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAw5BiqtnEkblKHGkyunziXpqu6eMcQ+fRNOGNzlXwxTIs6jlw1wKg3nZkm4T32RI5Rx4KohsiSgiAeXADQbwnqG4+4Hq0OW3zZKZj7zQZfspIxkolEYY/M5YTY2dYIPl+QGnvK+LIRVp1geaAZ3dRRpv6si0zU29NxgRhiDJ5JLQ/3Za747zukMf+3GFYnseZEWPa8zri3Y1d6P5H2QZALdmOY/Ouzc5aMqPD7anKyhDosbZNcxbG0f0+ntwLf1HaFJxDuv5cQcsNZKbZzyhnqAMZkw9NSdB9R24HJgb5k4G5LkX8+B1WeaNArWJ6rp14w+o4PEs/PE1q8EIn+dVVdQIDAQAB",
+    "permissions":  [
+                        "activeTab",
+                        "scripting",
+                        "nativeMessaging"
+                    ],
+    "action":  {
+                   "default_popup":  "popup.html",
+                   "default_title":  "AutoApply Assistant"
+               }
+}
