@@ -1,11 +1,40 @@
-# AutoApply HQ 2.5 | Private source snapshot
+# AutoApply HQ
 
-Personal AI-assisted application workflow, published here as a new code-only snapshot.
+**An AI-assisted job application workspace that tailors CVs to individual roles using evidence from the candidate’s own experience.** The candidate reviews the materials and stays in control of submission.
 
-- **backend/**: Python, SQLite, application workflow, CV orchestration and private publisher. Use the included isolated tests with the dependencies in pyproject.toml.
-- **site/**: React / Vinext interface, owner-gated Site routes, manual handoff, schema and test fixtures. The live Site binding is intentionally omitted.
-- **demo/**: synthetic example. It does not contact an employer, run a live worker or store real candidate data.
+## What it does
 
-Two independent tracks keep CV preparation available even when an employer form cannot be inspected. The candidate can review the PDF and use a manual handoff; opening an employer page never records submission. Automated submission remains subject to verification, duplicate protection and separate candidate authorisation.
+- Imports vacancies and matches them with application history to avoid duplicate work.
+- Uses a candidate’s CV, verified project details and other approved evidence to draft role-specific materials. Unsupported claims are not a way to fill a keyword gap.
+- Keeps CV preparation and employer-form verification independent. When automatic verification cannot finish, an eligible application can still be handed back to the candidate with the prepared PDF and employer link.
+- Tracks materials and outcomes separately. Opening an employer link or approving a document does not mark an application as submitted.
 
-This is not a live backup, a commercial release, or a deployable copy of the owner environment. No Git history, application databases, CVs, deployment bindings, credentials, scheduler state or account files are included. Non-production placeholders replace private deployment identifiers. Do not connect this snapshot to production; explicitly configure any development integrations and use synthetic data.
+## System overview
+
+```mermaid
+flowchart LR
+    V[Vacancy sources] --> Q[Python workflow + SQLite]
+    E[Candidate evidence] --> P[AI-assisted preparation]
+    Q --> P
+    Q --> F[Employer-form verification]
+    P --> R[Private review workspace]
+    F --> R
+    R --> H[Candidate decides how to apply]
+    H --> O[Outcome recorded separately]
+```
+
+| Folder | What to look at |
+|---|---|
+| [backend/](backend/) | Python workflow, SQLite state, evidence and document checks, application safeguards and regression tests |
+| [site/](site/) | React/Vinext review interface, owner-gated routes and candidate-operated handoff |
+| [demo/](demo/) | [Synthetic example](demo/manual-handoff.json) showing prepared materials before employer verification finishes |
+
+## Design decisions
+
+- **Evidence before wording.** Suitability and factual claims are checked separately from ATS scoring.
+- **Keep useful work available.** A blocked employer form does not discard the candidate’s CV or grant submission permission.
+- **Make ownership explicit.** The backend owns application state; the interface shows it, asks for candidate decisions and records confirmed outcomes.
+
+## Scope of this repository
+
+This is a portfolio source snapshot of a personal project built with AI assistance, not a hosted service or an installer. The [demo](demo/manual-handoff.json) is fictional and makes no external requests. The hosted workspace, deployment identifiers, credentials, candidate material and application records are not included. Use synthetic data and isolated settings when exploring the code.
