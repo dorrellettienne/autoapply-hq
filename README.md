@@ -1,6 +1,6 @@
-# AutoApply HQ
+# Job Match & Application Tracker
 
-**An AI agent for job discovery and application preparation.** AutoApply HQ finds and ranks vacancies, assesses fit, and tailors CVs using evidence from the candidate’s own experience. The candidate decides what gets submitted.
+**An AI agent for evidence-based job discovery and application tracking.** It ranks vacancies against evidence from your work and projects, flags gaps and duplicates, and tracks each application through review. You decide whether to apply.
 
 ## What it does
 
